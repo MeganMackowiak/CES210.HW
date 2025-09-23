@@ -1,0 +1,53 @@
+Basics (PARTICIPATE)
+
+git add . //adding eveything to the staging area 
+git commit -m "file name" // says hey lets add this to the the big cloud that stores everything 
+git pull // means getting other peoples changes from github to add to your code 
+git status  // lets me know the status of what is going on 
+
+define the kind of variable I want it to be always 
+        int x= 5
+        float 
+        string 
+        bool 
+        double 
+
+Get in the habit of putting comments in the code 
+{} = when I am going to be using a block of code using for loops and it begins and ends the loop 
+
+Console.WriteLine($"...{variable...}") // hows you concatante same as using print(f" ")
+
+string resp = Console.ReadLine(); // always a string no matter if it is an int or anything else 
+int x = int.Parse(resp); // does the same thing as Console.ReadLine but as an int 
+string xString = x.ToString(); 
+
+bool KeepRunning = false;
+string grade = "A"; 
+if(KeepRunning && grade == "A") //&& means its just and  || is or  one = is giving something an assignment  
+{
+}
+else if(new conditions (KeepRunning)) lower case t in true FYI 
+
+
+
+for(int i = 0; i<5; itt) // itt means incrementing 
+
+    Console.WriteLine(i); 
+//that output would be 0 1 2 3 4 
+
+foeach(string color in colors) 
+
+Random
+int x = ......
+
+function 
+bool GetRandomBool(int x)
+{
+    return true; 
+
+    if(x>0)
+        return true;
+    else 
+        return false; 
+}
+
