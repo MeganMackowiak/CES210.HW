@@ -1,4 +1,5 @@
 using System;
+using System.Net.Security;
 //using System.Runtime.InteropServices.Marshalling;
 
 class Program
@@ -25,7 +26,7 @@ class Program
         else if (score >= 70)
         {
             Console.WriteLine("Your grade is a C");
-        }
+        } 
 
         else if (score >= 60)
         {
